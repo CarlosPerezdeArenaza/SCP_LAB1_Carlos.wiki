@@ -1,5 +1,40 @@
 Welcome to the SCP_LAB1_Carlos wiki!
 # Project Overview
 The project we are going to talk about on this wiki page is called: _Simulation study of cochlear implants
-stimulation protocols and its application to surgical planning_ it's a TFG that was done by Hector Dejea i Velardo on 2014.
-### Motivation: This project aims to study the effects of the electrical stimulation in the cochlear structures produced by cochlear implants as well as to demonstrate that computational modeling and simulation are powerful tools in order to obtain accurate patient-specific predictions.
+stimulation protocols and its application to surgical planning_ it's a TFG that was done by Hector Dejea i Velardo on 2014, and the aim of this wiki page is to explain a little bit the other projects and implications in which the results of this work were used in their publications.
+
+On this page you can find a little summary of Hèctor's work with a few explanations of it's methodology and also if you are interested on which would be the impact that this simulations could give to the society you can find it on this page.
+
+## Impact
+Hearing impairment is a prevalent condition that affects millions of individuals worldwide, both in adults and newborns. It is a significant global health issue, as it can have a profound impact on various aspects of a person's life, including communication, social interactions, and overall well-being. Recognizing the far-reaching consequences of hearing loss, researchers and healthcare professionals are tirelessly working to develop effective treatments that are both affordable and minimally invasive.
+
+
+Among the various types of hearing loss, sensorineural hearing loss (SHL) is particularly common. It occurs when there are deficiencies within the cochlea, a spiral-shaped structure in the inner ear responsible for converting sound vibrations into electrical signals that the brain can interpret. When the severity of hearing loss becomes too great, cochlear implantation is often recommended as a potential solution, even though it involves a surgical procedure. Cochlear implants are remarkable electronic devices that bypass the damaged parts of the ear and directly stimulate the auditory nerve, allowing individuals with severe hearing loss to regain some level of auditory perception.
+
+<div style="text-align: center;">
+  <img src=(https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/596ed175-8832-4810-96f8-b7b8bf5e7f33) alt="Image description">
+</div>
+
+
+
+
+However, the outcomes of cochlear implants can vary significantly from one patient to another. This is primarily due to the diverse anatomical characteristics of the cochlea and the varying degrees of hearing impairment individuals may experience. To address this challenge and enhance the effectiveness of cochlear implants, researchers are exploring the power of computational modeling and finite element simulations.
+Computational modeling enables researchers to simulate and analyze the complex interactions between the implant and the cochlea before the actual surgery takes place. By creating virtual models of the cochlea and the implant, researchers can predict and optimize various parameters that can significantly influence the implant's performance. 
+
+These parameters include the depth of insertion into the cochlea, the arrangement of electrodes, the total amount of electrical current emitted by the implant, and the specific model of the implant used. By tailoring these parameters to suit each patient's unique needs, researchers aim to maximize the efficacy and functionality of cochlear implants, ultimately leading to improved outcomes.
+In this research project, investigators are examining three distinct implant protocols: monopolar, bipolar, and tripolar. Each protocol involves specific arrangements of electrodes within the cochlea, which determine how electrical stimulation is delivered to the auditory nerve. Through computational modeling and simulations, researchers are investigating the effects of these different protocols on cochlear function and the resulting auditory perception. They can analyze the distribution of electrical current within the cochlea, identify potential challenges, and optimize the implant parameters accordingly.
+
+## Methodology used
+
+The use of computational simulations has proven to be highly valuable in understanding the intricate behavior of implanted cochlea. By visualizing and analyzing the electrical stimulation patterns within the cochlea, researchers can gain insights into how the implant interacts with the auditory system and how it can be optimized for maximum benefit. These simulations help identify potential complications or limitations associated with specific implant parameters, allowing researchers to refine and improve the implant design.
+Moreover, researchers have conducted extensive validation studies to demonstrate the feasibility and reliability of their computational models and simulations. By comparing their results with existing literature and clinical data, they ensure the accuracy and effectiveness of their findings. This rigorous validation process enhances confidence in the computational approach and reinforces its potential as a valuable tool in optimizing cochlear implant outcomes.
+
+
+## Context of the project
+
+It is essential to highlight that this research project is part of a larger and comprehensive initiative called the European Project HEAR-EU. This initiative, supported by grant agreement 304857, aims to address various aspects of hearing-related issues, including research, technological advancements, and healthcare interventions. The findings presented in this study contribute to the overarching goals of the HEAR-EU project, which seeks to improve the lives of individuals with hearing impairments by advancing our understanding of hearing mechanisms and developing innovative solutions.
+In conclusion, the study of cochlear implants through computational modeling and simulations holds great promise in optimizing the outcomes of individuals with severe hearing loss. By leveraging the power of virtual simulations, researchers can refine the implant parameters and customize the treatment approach for each patient, maximizing the implant's performance and adaptability. This research has the potential to make cochlear implantation more effective, affordable, and minimally invasive, thereby significantly improving the lives of those living with hearing impairments and enabling them to experience the joy of sound once again.
+
+
+
+
