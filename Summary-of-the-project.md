@@ -39,19 +39,19 @@ In conclusion, the study of cochlear implants through computational modeling and
 ![Ceresa et al(2014). Patient-specific simulation of implant placement and function for cochlea implantation surgery planning](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/68bcc2a4-df61-49ad-96ce-69c0ce2ddba9)
 
 
-Ceresa et al(2014). Patient-specific simulation of implant placement and function for cochlea implantation surgery planning
+[Ceresa et al(2014). Patient-specific simulation of implant placement and function for cochlea implantation surgery planning](https://link.springer.com/chapter/10.1007/978-3-319-10470-6_7)
 
 
 ![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/9f988627-537c-4af2-b629-a872ee20b514)
 
 
-[Mangado et al (2016). Monopolar stimulation of the implanted cochlea: A synthetic population-based StudyBT](#https://www.google.com/)
+[Mangado et al (2016). Monopolar stimulation of the implanted cochlea: A synthetic population-based StudyBT](https://www.researchgate.net/publication/314375631_Monopolar_Stimulation_of_the_Implanted_Cochlea_A_Synthetic_Population-Based_Study)
 
 
 ![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/9c146bcd-591e-441e-9edf-46e5a70f3250)
 
 
-Mangado et al 2015. Automatic Model Generation Framework for Computational Simulation
-of Cochlear Implantation
+[Mangado et al 2015. Automatic Model Generation Framework for Computational Simulation
+of Cochlear Implantation](https://link.springer.com/article/10.1007/s10439-015-1541-y)
  
 
