@@ -34,6 +34,24 @@ Moreover, researchers have conducted extensive validation studies to demonstrate
 It is essential to highlight that this research project is part of a larger and comprehensive initiative called the European Project HEAR-EU. This initiative, supported by grant agreement 304857, aims to address various aspects of hearing-related issues, including research, technological advancements, and healthcare interventions. The findings presented in this study contribute to the overarching goals of the HEAR-EU project, which seeks to improve the lives of individuals with hearing impairments by advancing our understanding of hearing mechanisms and developing innovative solutions.
 In conclusion, the study of cochlear implants through computational modeling and simulations holds great promise in optimizing the outcomes of individuals with severe hearing loss. By leveraging the power of virtual simulations, researchers can refine the implant parameters and customize the treatment approach for each patient, maximizing the implant's performance and adaptability. This research has the potential to make cochlear implantation more effective, affordable, and minimally invasive, thereby significantly improving the lives of those living with hearing impairments and enabling them to experience the joy of sound once again.
 
+## Other projects were this research was cited
+
+![Ceresa et al(2014). Patient-specific simulation of implant placement and function for cochlea implantation surgery planning](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/68bcc2a4-df61-49ad-96ce-69c0ce2ddba9)
 
 
+Ceresa et al(2014). Patient-specific simulation of implant placement and function for cochlea implantation surgery planning
+
+
+![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/9f988627-537c-4af2-b629-a872ee20b514)
+
+
+Mangado et al (2016). Monopolar stimulation of the implanted cochlea: A synthetic population-based StudyBT
+
+
+![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/9c146bcd-591e-441e-9edf-46e5a70f3250)
+
+
+Mangado et al 2015. Automatic Model Generation Framework for Computational Simulation
+of Cochlear Implantation
+ 
 
