@@ -1,7 +1,8 @@
 Welcome to the SCP_LAB1_Carlos wiki!
 # Project Overview
 The project we are going to talk about on this wiki page is called: _Simulation study of cochlear implants
-stimulation protocols and its application to surgical planning_ it's a TFG that was done by Hector Dejea i Velardo on 2014, and the aim of this wiki page is to explain a little bit the other projects and implications in which the results of this work were used in their publications.
+stimulation protocols and its application to surgical planning_ it's a TFG that was done by Hector Dejea i Velardo on 2014.
+On this wiki page you will find some content related to his work and also some other articles were he collaborated with his simulation and results, on the other wiki pages of this repository you can find  a summary of the introduction, abstract, impact and results of this other papers if you are interested on this topic, and also the references and my contact
 
 On this page you can find a little summary of Hèctor's work with a few explanations of it's methodology and also if you are interested on which would be the impact that this simulations could give to the society you can find it on this page.
 
