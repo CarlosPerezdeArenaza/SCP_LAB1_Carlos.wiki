@@ -45,7 +45,7 @@ Ceresa et al(2014). Patient-specific simulation of implant placement and functio
 ![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/9f988627-537c-4af2-b629-a872ee20b514)
 
 
-Mangado et al (2016). Monopolar stimulation of the implanted cochlea: A synthetic population-based StudyBT
+[Mangado et al (2016). Monopolar stimulation of the implanted cochlea: A synthetic population-based StudyBT](#https://www.google.com/)
 
 
 ![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/9c146bcd-591e-441e-9edf-46e5a70f3250)
