@@ -6,7 +6,7 @@ This study addresses the variability in outcomes of cochlear implantation surger
 ![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/88148dbe-3dcd-4697-8f38-058c080ea5f2)
 
 
-![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/5ef82364-934b-4136-a78d-db4fb0da4013)
+![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/d8184b45-d83c-4796-bbd8-59712e55f6da)
 
 
 ## Conclusions
