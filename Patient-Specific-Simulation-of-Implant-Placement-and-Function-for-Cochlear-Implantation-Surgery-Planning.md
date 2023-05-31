@@ -3,10 +3,14 @@ This study presents a framework for patient-specific electrical stimulation of t
 ## Introduction
 This study addresses the variability in outcomes of cochlear implantation surgeries and aims to improve implant design and surgical protocols. By creating an accurate and personalized stimulation model of the cochlea, the researchers aim to enhance implant insertion planning and treatment selection. They build a detailed simulation model based on high-resolution μCT data, combining human imaging techniques, finite element methods, and a nerve fiber model. The model allows for predicting the spread of electrical signals in the cochlea and the location of nerve activation after surgery. The paper outlines the methodology for image acquisition, statistical shape model creation, finite element mesh adaptation, and the electrical conduction model. Additionally, it describes experiments conducted and the integration of a neural nerve fiber model with the simulation results.
 
-![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/88148dbe-3dcd-4697-8f38-058c080ea5f2)
 
+<p align="center">
+  <img src="https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/88148dbe-3dcd-4697-8f38-058c080ea5f2">
+<p />
 
-![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/d8184b45-d83c-4796-bbd8-59712e55f6da)
+<p align="center">
+  <img src="https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/d8184b45-d83c-4796-bbd8-59712e55f6da">
+<p />
 
 
 ## Conclusions
