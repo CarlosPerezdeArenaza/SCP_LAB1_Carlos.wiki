@@ -5,6 +5,7 @@ This study focuses on assessing the functional outcomes of cochlear implants in 
 ## Introduction
 
 Over 5% of people worldwide over the age of 45 with severe hearing impairment are eligible for cochlear implantation (CI) surgery. However, the outcomes of CI vary greatly due to patient-specific factors, making it crucial to accurately predict surgical outcomes. Computational models have shown promise in predicting CI outcomes, including personalized cases. In this study, a statistical shape model (SSM) was created from high-resolution μCT data to capture inter-patient variability and enable virtual patient sampling. A virtual insertion algorithm was developed to deform the electrode array based on the patient's cochlear anatomy, allowing control over surgical insertion parameters. The proposed framework generates a comprehensive finite element model of the CI, followed by computational electrical simulations. The method has been improved by using a more detailed cochlear model and a surgical simulator software for accurate electrode positioning. This framework enables the assessment of nerve stimulation zones in a group of virtual patients, aiding in electrode design and optimization of stimulation parameters.
+![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/4008f81c-246b-4e60-9bef-0e32a14e8fba)
 
 ## Conclusions
 
