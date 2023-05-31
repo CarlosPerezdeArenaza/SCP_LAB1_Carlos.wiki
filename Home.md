@@ -12,8 +12,11 @@ Hearing impairment is a prevalent condition that affects millions of individuals
 
 
 Among the various types of hearing loss, sensorineural hearing loss (SHL) is particularly common. It occurs when there are deficiencies within the cochlea, a spiral-shaped structure in the inner ear responsible for converting sound vibrations into electrical signals that the brain can interpret. When the severity of hearing loss becomes too great, cochlear implantation is often recommended as a potential solution, even though it involves a surgical procedure. Cochlear implants are remarkable electronic devices that bypass the damaged parts of the ear and directly stimulate the auditory nerve, allowing individuals with severe hearing loss to regain some level of auditory perception.
+<p align="center">
+  <img src="https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/05863232-8f45-4cf8-9d20-3c1fd1392430">
+<p />
 
-![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/05863232-8f45-4cf8-9d20-3c1fd1392430)
+
 ![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/10f4996b-2ba2-4f84-b006-397c1d206325)
 
 
