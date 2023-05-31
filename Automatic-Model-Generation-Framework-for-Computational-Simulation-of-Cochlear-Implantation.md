@@ -8,7 +8,9 @@ The resulting computational model allows for the investigation of the effects of
 
 Overall, this research presents an innovative approach to address the challenges associated with computational modeling of cochlear implantation, enabling more accurate assessments of implant performance and potential outcomes before the actual surgical procedure.
 
-![image](https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/314c000b-ba8b-4f00-8454-391d6694510f)
+<p align="center">
+  <img src="https://github.com/CarlosPerezdeArenaza/SCP_LAB1_Carlos/assets/132482596/314c000b-ba8b-4f00-8454-391d6694510f">
+<p />
 
 
 Figure 2 in Mangado et al (2015): Editing Automatic Model Generation Framework for Computational Simulation of Cochlear Implantation
